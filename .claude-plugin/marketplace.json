@@ -1,0 +1,11 @@
+{
+  "name": "villaro",
+  "owner": { "name": "Villaro" },
+  "plugins": [
+    {
+      "name": "villaro-autocad-2d",
+      "source": "./plugins/villaro-autocad-2d",
+      "description": "Villaro furniture 2D drawings in AutoCAD 2024: measurement brief, KASA-approved drafting rules, A3 DWT and the local AutoCAD connector."
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "job_id": "",
+  "item": "",
+  "drawing_path": "",
+  "drawing_revision": "00",
+  "brief": {
+    "version": 1,
+    "sources": [],
+    "overall_mm": {
+      "width_or_length": null,
+      "depth": null,
+      "height": null
+    },
+    "front": "",
+    "datum": "",
+    "views": [],
+    "features": [],
+    "unresolved_required": []
+  },
+  "approval": {
+    "brief_version": null,
+    "user_response": ""
+  },
+  "review": {},
+  "notes": []
+}

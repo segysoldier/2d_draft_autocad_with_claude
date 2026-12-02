@@ -1,0 +1,17 @@
+Villaro AutoCAD - Windows setup for Claude
+
+Requires Windows, full AutoCAD 2024, and the Claude desktop app (with its Code tab) or Claude Code. Use your own Windows and Claude accounts. Run AutoCAD and Claude under the same Windows user and privilege level.
+
+1. Extract the complete ZIP. Keep Install-Villaro-Claude.cmd, Install-Villaro-Claude.ps1, payload-sha256.json and the plugins folder together.
+2. Quit Claude (and Codex, if it uses the Villaro connector). Open AutoCAD 2024 and any test drawing.
+3. Run Install-Villaro-Claude.cmd. It checks the package, copies the connector to %LOCALAPPDATA%\Villaro\AutoCAD2024, installs the skill for Claude Code, registers the "villaro-autocad" connector for Claude Code and the Claude desktop app, and puts villaro-autocad-2d-skill.zip on your Desktop. Existing files are backed up first.
+4. Start Claude.
+   - Best: the Code tab of the Claude desktop app (or the "claude" command), opened on your project folder. This runs the full workflow, including the PowerShell helpers that open the DWT and show the saved DWG.
+   - Desktop chat: in Settings > Capabilities > Skills, upload villaro-autocad-2d-skill.zip from your Desktop. Chat can do the brief, reviews and connector drawing, but cannot run the PowerShell helpers.
+5. First test: "Use /villaro-autocad-2d and tell me which drawing is active in AutoCAD."
+6. New item: "Use /villaro-autocad-2d for a new furniture drawing. Read the attached references and show me the brief before drawing."
+   Existing job: "Use /villaro-autocad-2d to change [part]. Start from my manual edits in [full DWG path] and save to that same file."
+
+The skill shows a measurement brief and waits for your OK before drawing. After your OK it creates the drawing from the included DWT, saves the DWG and opens it as the active editable tab in AutoCAD. PDF is made only when you ask for it.
+
+Check the package only (no changes): Install-Villaro-Claude.cmd -ValidateOnly

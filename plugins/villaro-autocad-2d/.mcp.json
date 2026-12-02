@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "villaro-autocad": {
+      "command": "${CLAUDE_PLUGIN_ROOT}/connector/AutoCAD2024/VillaroAutoCAD.exe",
+      "args": []
+    }
+  }
+}

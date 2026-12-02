@@ -1,0 +1,2 @@
+# Keep every file byte-exact so payload-sha256.json checksums match on Windows.
+* -text
